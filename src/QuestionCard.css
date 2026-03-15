@@ -1,0 +1,55 @@
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: rgb(41, 41, 41);
+    width: clamp(5rem, 20vw, 25rem);
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 2px solid rgb(41, 41, 41);
+    transition: box-shadow 0.3s ease-in-out, border 0.3s ease-in-out;
+    cursor: pointer;
+}
+.card:hover{
+    border: 2px solid rgb(34, 162, 236);
+    box-shadow: 0 0 10px rgba(52, 181, 255, 1);
+}
+.card h3{
+    margin-bottom: 2rem;
+}
+
+.Easy{
+    text-align: center;
+    color: rgb(52, 181, 255);
+    width: 4rem;
+    background-color: rgb(8, 66, 100);
+    border: 2px solid rgb(17, 121, 180);
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgb(73, 187, 253);
+}
+.Medium{
+    text-align: center;
+    color: rgb(233, 141, 2);
+    width: 5rem;
+    background-color: rgb(97, 71, 0);
+    border: 2px solid rgb(233, 141, 2);
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgb(233, 141, 2);
+}
+.Hard{
+    text-align: center;
+    color: rgb(255, 72, 0);
+    width: 4rem;
+    background-color: rgb(112, 0, 0);
+    border: 2px solid rgb(255, 72, 0);
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgb(255, 72, 0);
+}
+.ans{
+    text-align: start;
+}
+
+.card-top{
+    display: flex;
+    justify-content: space-between;
+}
